@@ -3,6 +3,7 @@ from pathlib import Path
 class Settings(BaseSettings):
     DATABASE_URL :str
     DEBUG : bool = False
+    EMBEDDING_DIMENSION: int = 768
     
     model_config = SettingsConfigDict(
         env_file= Path(__file__).resolve().parents[3] /".env",
